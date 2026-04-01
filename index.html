@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mooclafo | Baju Bayi Premium & Nyaman</title>
+    <style>
+        :root {
+            --primary-pink: #ffb6c1;
+            --soft-bg: #fffaf0;
+            --text-color: #5d5d5d;
+            --accent-green: #77dd77;
+        }
+
+        body { 
+            font-family: 'Helvetica Neue', Arial, sans-serif; 
+            margin: 0; 
+            color: var(--text-color); 
+            background-color: var(--soft-bg); 
+            line-height: 1.6;
+        }
+
+        /* Navigasi (Nomor 2) */
+        nav {
+            padding: 15px 0;
+            background: white;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            z-index: 1000;
+            text-align: center;
+            position: sticky;
+        }
+        nav a {
+            color: var(--text-color);
+            margin: 0 15px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+            nav a:hover { color: var(--primary-pink); }
+
+        header { 
+            color: white; 
+            padding: 4rem 1rem; 
+            text-align: center; 
+            background: var(--primary-pink); 
+        }
+
+        .hero h2 { font-size: 2rem; color: #ff69b4; }
+
+        .grid-produk { 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 30px; 
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+            display: grid; 
+        }
+
+        .card { 
+            border-radius: 20px; 
+            padding: 20px; 
+            text-align: center; 
+            transition: transform 0.3s ease;
+            border: 1px solid #f0f0f0;
+            background: white; 
+        }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .card img { width: 100%; border-radius: 15px; margin-bottom: 15px; }
+
+        .btn-wa { 
+            background: var(--accent-green); 
+            color: white; 
+            padding: 12px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            margin-top: 15px;
+            display: block; 
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">HOME</a>
+        <a href="#katalog">KOLEKSI</a>
+        <a href="https://wa.me/62xxxxxxxx">HUBUNGI KAMI</a>
+    </nav>
+
+    <header>
+        <h1>Mooclafo</h1>
+        <p>Sentuhan Lembut untuk Buah Hati Tercinta</p>
+    </header>
+
+    <section class="hero" style="text-align:center; padding-top: 40px;">
+        <h2>Koleksi Terbaru</h2>
+        <p>Pilihan terbaik untuk kenyamanan si kecil</p>
+    </section>
+
+    <div id="katalog" class="grid-produk">
+        <div class="card">
+            <img src="images/mooclafo1.jpg" alt="Jumper Pastel Mooclafo">
+            <h3>Jumper Pastel Series</h3>
+            <p><strong>Rp 75.000</strong></p>
+            <a href="https://wa.me/6282118576295?text=Halo%20Mooclafo,%20saya%20mau%20pesan%20Jumper%20Pastel" class="btn-wa">Order via WA</a>
+        </div>
+
+        <div class="card">
+            <img src="images/mooclafo1.jpg" alt="Setelan Sleepy Mooclafo">
+            <h3>Setelan Sleepy Cloud</h3>
+            <p><strong>Rp 120.000</strong></p>
+            <a href="https://wa.me/6282118576295?text=Halo%20Mooclafo,%20saya%20mau%20pesan%20Setelan%20Sleepy" class="btn-wa">Order via WA</a>
+        </div>
+        
+        </div>
+
+    <section style="background: white; padding: 60px 20px; text-align: center; margin-top: 40px;">
+        <h2 style="color: var(--primary-pink); margin-bottom: 30px;">Mengapa Harus Mooclafo?</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; max-width: 1000px; margin: auto;">
+            
+            <div style="max-width: 250px;">
+                <span style="font-size: 3rem;">☁️</span>
+                <h3>Bahan Super Lembut</h3>
+                <p>Menggunakan 100% katun organik yang aman dan nyaman untuk kulit sensitif bayi.</p>
+            </div>
+
+            <div style="max-width: 250px;">
+                <span style="font-size: 3rem;">🧵</span>
+                <h3>Jahitan Rapi</h3>
+                <p>Setiap detail jahitan dipastikan kuat dan halus agar tidak membuat bayi gatal.</p>
+            </div>
+
+            <div style="max-width: 250px;">
+                <span style="font-size: 3rem;">🚚</span>
+                <h3>Kirim Se-Indonesia</h3>
+                <p>Kami bekerja sama dengan ekspedisi terpercaya untuk mengantar paket sampai ke rumah Anda.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; color: #aaa;">
+        &copy; 2026 Mooclafo Baby Store.
+    </footer>
+
+</body>
+</html>
