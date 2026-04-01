@@ -4,144 +4,259 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mooclafo | Baju Bayi Premium & Nyaman</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    
     <style>
         :root {
             --primary-pink: #ffb6c1;
-            --soft-bg: #fffaf0;
-            --text-color: #5d5d5d;
-            --accent-green: #77dd77;
+            --dark-pink: #ff8fa3;
+            --soft-bg: #fffafb;
+            --text-color: #4a4a4a;
+            --accent-green: #88d498;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
         }
 
         body { 
-            font-family: 'Helvetica Neue', Arial, sans-serif; 
-            margin: 0; 
+            font-family: 'Quicksand', sans-serif; 
             color: var(--text-color); 
             background-color: var(--soft-bg); 
             line-height: 1.6;
+            scroll-behavior: smooth;
         }
 
-        /* Navigasi (Nomor 2) */
+        /* --- NAVIGASI --- */
         nav {
-            padding: 15px 0;
-            background: white;
-            top: 0;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-            z-index: 1000;
-            text-align: center;
+            padding: 20px 5%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
             position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+            z-index: 1000;
         }
-        nav a {
+        
+        .logo { 
+            font-weight: 700; 
+            font-size: 1.6rem; 
+            color: var(--primary-pink); 
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        nav .menu a {
             color: var(--text-color);
-            margin: 0 15px;
+            margin-left: 25px;
             font-weight: 600;
             font-size: 0.9rem;
             transition: 0.3s;
             text-decoration: none;
+            text-transform: uppercase;
         }
-            nav a:hover { color: var(--primary-pink); }
+        nav .menu a:hover { color: var(--primary-pink); }
 
+        /* --- HERO HEADER --- */
         header { 
-            color: white; 
-            padding: 4rem 1rem; 
+            padding: 100px 20px; 
             text-align: center; 
-            background: var(--primary-pink); 
+            background: linear-gradient(135deg, #ffb6c1 0%, #ffcfd7 100%);
+            color: white;
+            border-bottom-left-radius: 60px;
+            border-bottom-right-radius: 60px;
         }
+        header h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; opacity: 0.9; font-weight: 400; }
 
-        .hero h2 { font-size: 2rem; color: #ff69b4; }
+        /* --- KATALOG SECTION --- */
+        .section-title { 
+            text-align: center; 
+            margin-top: 80px; 
+            margin-bottom: 20px;
+        }
+        .section-title h2 { 
+            font-size: 2.2rem; 
+            color: var(--dark-pink); 
+            margin-bottom: 10px; 
+        }
+        .section-title .line { 
+            width: 60px; 
+            height: 4px; 
+            background: var(--primary-pink); 
+            margin: auto; 
+            border-radius: 10px;
+        }
 
         .grid-produk { 
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
-            gap: 30px; 
-            padding: 40px 20px;
-            max-width: 1100px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 40px; 
+            padding: 50px 5%;
+            max-width: 1200px;
             margin: auto;
-            display: grid; 
         }
 
         .card { 
-            border-radius: 20px; 
+            border-radius: 35px; 
             padding: 20px; 
             text-align: center; 
-            transition: transform 0.3s ease;
-            border: 1px solid #f0f0f0;
-            background: white; 
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: var(--white); 
+            box-shadow: var(--shadow);
         }
-        .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
-        .card img { width: 100%; border-radius: 15px; margin-bottom: 15px; }
+        .card:hover { 
+            transform: translateY(-15px); 
+            box-shadow: 0 20px 40px rgba(255, 182, 193, 0.25); 
+        }
+        
+        .card img { 
+            width: 100%; 
+            border-radius: 25px; 
+            margin-bottom: 20px; 
+            aspect-ratio: 1/1;
+            object-fit: cover;
+        }
+
+        .card h3 { font-size: 1.4rem; margin-bottom: 8px; color: #333; }
+        .price { 
+            color: var(--dark-pink); 
+            font-size: 1.3rem; 
+            font-weight: 700; 
+            margin-bottom: 20px; 
+            display: block; 
+        }
 
         .btn-wa { 
             background: var(--accent-green); 
             color: white; 
-            padding: 12px; 
+            padding: 15px 25px; 
             text-decoration: none; 
-            border-radius: 50px; 
-            font-weight: bold; 
-            margin-top: 15px;
-            display: block; 
+            border-radius: 20px; 
+            font-weight: 700; 
+            display: block;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(136, 212, 152, 0.3);
+        }
+        .btn-wa:hover { 
+            background: #6fc281; 
+            transform: scale(1.03); 
+            box-shadow: 0 6px 20px rgba(136, 212, 152, 0.4);
+        }
+
+        /* --- FEATURES SECTION --- */
+        .features { 
+            background: white; 
+            padding: 100px 5%; 
+            text-align: center; 
+            margin: 80px 0;
+            border-radius: 60px;
+        }
+
+        .feature-grid {
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 40px; 
+            max-width: 1100px; 
+            margin: 50px auto 0 auto;
+        }
+
+        .feature-item { 
+            flex: 1; 
+            min-width: 250px; 
+            padding: 30px;
+            border-radius: 30px;
+            background: var(--soft-bg);
+        }
+        .feature-icon { font-size: 3.5rem; margin-bottom: 15px; display: block; }
+        .feature-item h3 { margin-bottom: 10px; color: var(--dark-pink); }
+
+        /* --- FOOTER --- */
+        footer { 
+            text-align: center; 
+            padding: 60px 20px; 
+            color: #b0b0b0; 
+            font-size: 0.95rem; 
+        }
+
+        /* Responsive Mobile */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.5rem; }
+            nav { padding: 15px 5%; }
+            .logo { font-size: 1.3rem; }
         }
     </style>
 </head>
 <body>
+
     <nav>
-        <a href="#">HOME</a>
-        <a href="#katalog">KOLEKSI</a>
-        <a href="https://wa.me/62xxxxxxxx">HUBUNGI KAMI</a>
+        <a href="#" class="logo">MOOCLAFO</a>
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#katalog">Koleksi</a>
+            <a href="https://wa.me/6282118576295">Hubungi</a>
+        </div>
     </nav>
 
     <header>
         <h1>Mooclafo</h1>
-        <p>Sentuhan Lembut untuk Buah Hati Tercinta</p>
+        <p>Sentuhan Lembut & Premium untuk Buah Hati Tercinta</p>
     </header>
 
-    <section class="hero" style="text-align:center; padding-top: 40px;">
-        <h2>Koleksi Terbaru</h2>
-        <p>Pilihan terbaik untuk kenyamanan si kecil</p>
-    </section>
+    <div class="section-title" id="katalog">
+        <h2>Koleksi Pilihan</h2>
+        <div class="line"></div>
+    </div>
 
-    <div id="katalog" class="grid-produk">
+    <div class="grid-produk">
         <div class="card">
             <img src="images/mooclafo1.jpg" alt="Jumper Pastel Mooclafo">
             <h3>Jumper Pastel Series</h3>
-            <p><strong>Rp 75.000</strong></p>
-            <a href="https://wa.me/6282118576295?text=Halo%20Mooclafo,%20saya%20mau%20pesan%20Jumper%20Pastel" class="btn-wa">Order via WA</a>
+            <span class="price">Rp 75.000</span>
+            <a href="https://wa.me/6282118576295?text=Halo%20Mooclafo,%20saya%20mau%20pesan%20Jumper%20Pastel" class="btn-wa">Order via WhatsApp</a>
         </div>
 
         <div class="card">
             <img src="images/mooclafo1.jpg" alt="Setelan Sleepy Mooclafo">
             <h3>Setelan Sleepy Cloud</h3>
-            <p><strong>Rp 120.000</strong></p>
-            <a href="https://wa.me/6282118576295?text=Halo%20Mooclafo,%20saya%20mau%20pesan%20Setelan%20Sleepy" class="btn-wa">Order via WA</a>
+            <span class="price">Rp 120.000</span>
+            <a href="https://wa.me/6282118576295?text=Halo%20Mooclafo,%20saya%20mau%20pesan%20Setelan%20Sleepy" class="btn-wa">Order via WhatsApp</a>
         </div>
-        
-        </div>
+    </div>
 
-    <section style="background: white; padding: 60px 20px; text-align: center; margin-top: 40px;">
-        <h2 style="color: var(--primary-pink); margin-bottom: 30px;">Mengapa Harus Mooclafo?</h2>
-        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; max-width: 1000px; margin: auto;">
-            
-            <div style="max-width: 250px;">
-                <span style="font-size: 3rem;">☁️</span>
-                <h3>Bahan Super Lembut</h3>
-                <p>Menggunakan 100% katun organik yang aman dan nyaman untuk kulit sensitif bayi.</p>
+    <section class="features">
+        <h2 style="color: var(--dark-pink); font-size: 2rem;">Mengapa Bunda Memilih Kami?</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <span class="feature-icon">☁️</span>
+                <h3>Cotton Combed 30s</h3>
+                <p>Bahan organik yang ekstra lembut, menyerap keringat, dan tidak panas di kulit bayi.</p>
             </div>
-
-            <div style="max-width: 250px;">
-                <span style="font-size: 3rem;">🧵</span>
-                <h3>Jahitan Rapi</h3>
-                <p>Setiap detail jahitan dipastikan kuat dan halus agar tidak membuat bayi gatal.</p>
+            <div class="feature-item">
+                <span class="feature-icon">✨</span>
+                <h3>Hypoallergenic</h3>
+                <p>Proses pewarnaan alami yang bebas bahan kimia, aman bahkan untuk kulit sensitif.</p>
             </div>
-
-            <div style="max-width: 250px;">
-                <span style="font-size: 3rem;">🚚</span>
-                <h3>Kirim Se-Indonesia</h3>
-                <p>Kami bekerja sama dengan ekspedisi terpercaya untuk mengantar paket sampai ke rumah Anda.</p>
+            <div class="feature-item">
+                <span class="feature-icon">🚚</span>
+                <h3>Pengiriman Cepat</h3>
+                <p>Pesanan Bunda dikemas dengan penuh kasih dan dikirim secepat mungkin ke seluruh Indonesia.</p>
             </div>
-
         </div>
     </section>
 
-    <footer style="text-align: center; padding: 40px; color: #aaa;">
-        &copy; 2026 Mooclafo Baby Store.
+    <footer>
+        &copy; 2026 Mooclafo Baby Store. <br>
+        Dibuat dengan kasih sayang untuk kenyamanan si kecil.
     </footer>
 
 </body>
